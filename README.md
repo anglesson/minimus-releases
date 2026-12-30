@@ -33,7 +33,7 @@ O arquivo `docs/latest.json` é servido publicamente após o deploy.
   "downloads": {
     "darwin-arm64": "https://github.com/anglesson/minimus-releases/releases/download/v1.1.0/minimus-1.1.0-arm64.dmg",
     "win32-x64": "https://github.com/anglesson/minimus-releases/releases/download/v1.1.0/minimus-1.1.0-setup.exe",
-    "linux-x64": "https://github.com/anglesson/minimus-releases/releases/download/v1.1.0/minimus-1.1.0-x64.AppImage"
+    "linux-x64": "https://github.com/anglesson/minimus-releases/releases/download/v1.1.0/minimus-1.1.0-x86_64.AppImage"
   }
 }
 ```
@@ -46,7 +46,7 @@ O arquivo `docs/latest.json` é servido publicamente após o deploy.
 | `darwin-x64` | macOS Intel | `minimus-<versão>-x64.dmg` |
 | `win32-x64` | Windows x64 | `minimus-<versão>-setup.exe` |
 | `win32-arm64` | Windows ARM64 | instalador ARM64 (opcional) |
-| `linux-x64` | Linux x64 | `minimus-<versão>-x64.AppImage` |
+| `linux-x64` | Linux x64 | `minimus-<versão>-x86_64.AppImage` (`.deb`: `minimus-<versão>-amd64.deb`) |
 | `linux-arm64` | Linux ARM64 | AppImage ARM64 (opcional) |
 
 - `version`: versão semver mais recente (prefixo `v` opcional).
