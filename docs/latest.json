@@ -1,10 +1,10 @@
 {
-  "version": "1.1.0",
-  "notes": "Verificação de atualizações no aplicativo, suporte a downloads por plataforma e melhorias recentes.",
-  "publishedAt": "2026-12-30",
+  "version": "1.2.5",
+  "notes": "Versão 1.2.5 do minimus.",
+  "publishedAt": "2026-12-31",
   "downloads": {
-    "darwin-arm64": "https://github.com/anglesson/minimus-releases/releases/download/v1.1.0/minimus-1.1.0-arm64.dmg",
-    "win32-x64": "https://github.com/anglesson/minimus-releases/releases/download/v1.1.0/minimus-1.1.0-setup.exe",
-    "linux-x64": "https://github.com/anglesson/minimus-releases/releases/download/v1.1.0/minimus-1.1.0-x86_64.AppImage"
+    "darwin-arm64": "https://github.com/anglesson/minimus-releases/releases/download/v1.2.5/minimus-1.2.5-arm64.dmg",
+    "win32-x64": "https://github.com/anglesson/minimus-releases/releases/download/v1.2.5/minimus-1.2.5-setup.exe",
+    "linux-x64": "https://github.com/anglesson/minimus-releases/releases/download/v1.2.5/minimus-1.2.5-x86_64.AppImage"
   }
 }
