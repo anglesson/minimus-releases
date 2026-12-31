@@ -61,16 +61,15 @@ O app ainda aceita feeds no formato legado `{ "version", "url", "notes", "publis
 
 ## Publicando uma nova versão (automático)
 
-O fluxo normal é totalmente automático:
+O fluxo normal é:
 
 1. No repositório do app, atualize a versão em `package.json` **e** `apps/desktop/package.json` (elas precisam ser iguais).
-2. Faça merge/push na `main`.
-3. O workflow **Release Desktop** verifica se a tag `v<versão>` já existe:
-   - se já existe, não faz nada;
-   - se não existe, compila macOS (arm64), Windows (x64) e Linux (x64), cria e empurra a tag, publica os instaladores na Release deste repositório e atualiza `docs/latest.json`.
-4. O GitHub Pages publica o novo feed automaticamente.
+2. Faça merge/push na `main` do repositório do app.
+3. Crie e envie a tag `v<versão>` (ou rode manualmente **Actions → Release Desktop → Run workflow**).
+4. O workflow **Release Desktop** compila macOS (arm64), Windows (x64) e Linux (x64), cria e empurra a tag (se ainda não existir), publica os instaladores na Release deste repositório e atualiza `docs/latest.json`.
+5. O GitHub Pages publica o novo feed automaticamente.
 
-Para o passo 3 publicar a Release e atualizar o feed, é necessário configurar no repositório do app o secret `MINIMUS_RELEASES_TOKEN` (PAT com permissão de escrita em `anglesson/minimus-releases`). Sem o secret, o workflow ainda gera a tag e os artefatos do build, mas não publica a Release nem altera o feed.
+Para o passo 4 publicar a Release e atualizar o feed, é necessário configurar no repositório do app o secret `MINIMUS_RELEASES_TOKEN` (fine-grained PAT restrito a `anglesson/minimus-releases` com `Contents: Read and write`). Sem o secret, o workflow ainda gera a tag e os artefatos do build, mas não publica a Release nem altera o feed.
 
 Também é possível rodar manualmente em **Actions → Release Desktop → Run workflow**, informando a tag (ou deixando em branco para usar a versão do `package.json`) e notas opcionais.
 
@@ -78,11 +77,15 @@ Também é possível rodar manualmente em **Actions → Release Desktop → Run 
 
 O repositório principal do app contém `.github/workflows/release-desktop.yml`:
 
-- Dispara em push/merge na `main`, em tags `v*` e manualmente (`workflow_dispatch`).
-- Em push na `main`, só gera release quando há uma versão nova (tag `v<versão>` ainda inexistente).
+- Dispara em tags `v*` e manualmente (`workflow_dispatch`).
 - Compila macOS arm64, Windows x64 e Linux x64 em runners separados.
-- Cria a tag automaticamente após o build dos três sistemas passar.
+- Cria a tag (quando disparado manualmente) após o build dos três sistemas passar.
 - Publica os instaladores na Release de `minimus-releases` e atualiza `docs/latest.json` quando o secret `MINIMUS_RELEASES_TOKEN` está configurado.
+
+## Proteção do repositório
+
+- A branch `main` possui ruleset que bloqueia force-push, deleção e pushes diretos de terceiros (exigindo PR), com bypass para o publicador (`anglesson`) — necessário para o workflow atualizar `docs/latest.json`.
+- Tags `v*` possuem ruleset que bloqueia deleção e atualização.
 
 ## Limites e observações
 
