@@ -1,12 +1,12 @@
 {
-  "version": "1.5.0",
-  "notes": "Versão 1.5.0 do minimus.",
+  "version": "1.6.0",
+  "notes": "Versão 1.6.0 do minimus.",
   "publishedAt": "2027-01-01",
   "downloads": {
-    "darwin-arm64": "https://github.com/anglesson/minimus-releases/releases/download/v1.5.0/minimus-1.5.0-arm64.dmg",
-    "win32-x64": "https://github.com/anglesson/minimus-releases/releases/download/v1.5.0/minimus-1.5.0-setup.exe",
-    "linux-x64": "https://github.com/anglesson/minimus-releases/releases/download/v1.5.0/minimus-1.5.0-x86_64.AppImage"
+    "darwin-arm64": "https://github.com/anglesson/minimus-releases/releases/download/v1.6.0/minimus-1.6.0-arm64.dmg",
+    "win32-x64": "https://github.com/anglesson/minimus-releases/releases/download/v1.6.0/minimus-1.6.0-setup.exe",
+    "linux-x64": "https://github.com/anglesson/minimus-releases/releases/download/v1.6.0/minimus-1.6.0-x86_64.AppImage"
   },
-  "manifest": "{\"app\":\"minimus\",\"version\":\"1.5.0\",\"artifacts\":{\"darwin-arm64\":{\"url\":\"https://github.com/anglesson/minimus-releases/releases/download/v1.5.0/minimus-1.5.0-arm64-mac.zip\",\"sha256\":\"31ed6ecff4e94c47e985e669bfbaa76d62e42705160dcb0e390071ca8acb8715\",\"size\":144869980},\"win32-x64\":{\"url\":\"https://github.com/anglesson/minimus-releases/releases/download/v1.5.0/minimus-1.5.0-setup.exe\",\"sha256\":\"0ae1c247cdedcc3832a8ffc4bbbbfd12563b8efe77a44a62d27cccc0b28dd2d0\",\"size\":143825941},\"linux-x64\":{\"url\":\"https://github.com/anglesson/minimus-releases/releases/download/v1.5.0/minimus-1.5.0-x86_64.AppImage\",\"sha256\":\"daa1064aca9087545cb4e2dd2a4f3d9302b73481b7a8ffe3bfb685537ac10660\",\"size\":156257925}}}",
-  "signature": "mLPDatYdIzWKmHiIOgDNHzoqCoIFfN2N3QUp6oow3NmtBu0M5dBmgC3q1r8FuepuVtKkP24/q7QY3Zrw/820Cg=="
+  "manifest": "{\"app\":\"minimus\",\"version\":\"1.6.0\",\"artifacts\":{\"darwin-arm64\":{\"url\":\"https://github.com/anglesson/minimus-releases/releases/download/v1.6.0/minimus-1.6.0-arm64-mac.zip\",\"sha256\":\"bf63d62dbc58d298dcfcc9f78ef70baa93e9458aea2dfdff0432c573293428ca\",\"size\":144880982},\"win32-x64\":{\"url\":\"https://github.com/anglesson/minimus-releases/releases/download/v1.6.0/minimus-1.6.0-setup.exe\",\"sha256\":\"abe1b6b37af3a2d7bd89a25125036296cef32a4f78ff984051b55c7f21811b15\",\"size\":143856153},\"linux-x64\":{\"url\":\"https://github.com/anglesson/minimus-releases/releases/download/v1.6.0/minimus-1.6.0-x86_64.AppImage\",\"sha256\":\"08636a4af7bc6e747273f3c03c15607811109cebed4653ed602a246d718b0ce9\",\"size\":156278477}}}",
+  "signature": "vOhMgozumpY6rLE8BmmULBxfb6fWG0YZFsLH4af3xCLrmBzbHlqvzESTNmUUuWG0yLfj3+jiEozJN74dNC6pCA=="
 }
